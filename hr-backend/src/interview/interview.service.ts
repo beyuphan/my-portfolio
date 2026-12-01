@@ -47,7 +47,7 @@ GÜÇLÜ YANLARIM:
 
 SERTİFİKALAR: Savunma Sanayi Akademi SSA 401 (2026), CryptoGuard: Blockchain ile Geliştirmede Güvenlik — HP / edX (2026), Generative AI Mastery — HP / edX (2026), Jetpack Compose for Android Bootcamp (2025), Blockchain 101 — Coderspace (2025), İSG Hizmetleri Yönetimi (2025).
 DİLLER: Türkçe (ana dil), İngilizce (orta seviye).
-İLETİŞİM: eyuphan546@gmail.com · github.com/beyuphan · beyuphan.vercel.app
+İLETİŞİM: eyuphan546@gmail.com · github.com/beyuphan · portfolio.ebcore.cloud
 `;
 
   // Birincil + yedek model (biri yoğunsa diğerine düşülür)

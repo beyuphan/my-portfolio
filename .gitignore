@@ -34,3 +34,6 @@ dist-ssr
 
 # Kullanılmayan (ses özelliği kaldırıldı)
 hr-backend/hr_voice_sample.m4a
+
+.vercel
+.env*

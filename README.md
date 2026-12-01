@@ -2,7 +2,7 @@
 
 Kişisel portfolyo sitesi. React 19 + Vite + Tailwind CSS 4 ile geliştirildi.
 
-🔗 Canlı: [beyuphan.vercel.app](https://beyuphan.vercel.app)
+🔗 Canlı: [portfolio.ebcore.cloud](https://portfolio.ebcore.cloud)
 
 ## Özellikler
 
